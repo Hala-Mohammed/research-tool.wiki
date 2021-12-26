@@ -1,0 +1,7 @@
+Download Instruction:
+1. clone the repository or download the zip package.
+2. You can also use the open in Visual Studio option.
+3. After Saving the package to your local device , open it from Visual Studio through the "open website" option in the the file menu.
+4. Run it through your local host IIS.
+
+Test it, Modify it only for non-commercial purposes.
